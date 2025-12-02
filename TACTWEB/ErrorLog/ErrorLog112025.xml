@@ -1,0 +1,10 @@
+<?xml version="1.0" standalone="yes"?>
+<DocumentElement>
+  <ErrorLog>
+    <ID>1</ID>
+    <ErrorText>Thread was being aborted.</ErrorText>
+    <FileError>Users.aspx</FileError>
+    <FromUser>ADMIN</FromUser>
+    <TglError>2025-11-05 08:49:23</TglError>
+  </ErrorLog>
+</DocumentElement>
