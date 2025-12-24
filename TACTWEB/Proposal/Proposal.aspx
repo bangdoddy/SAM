@@ -861,8 +861,29 @@
                                                      <HeaderStyle CssClass="text-center font-weight-bold bg-light"></HeaderStyle>
                                                      <ItemStyle HorizontalAlign="Center"></ItemStyle>
                                                  </asp:TemplateField>
-                                                                                                 
-                                                 <asp:TemplateField HeaderText="Remarks" Visible="true" HeaderStyle-Width="15%">
+                                                 <asp:TemplateField HeaderText="Eff Date">
+                                                    <ItemTemplate>
+                                                    <asp:Label ID="lbleffdate" runat="server" Text='<%#DataBinder.Eval(Container.DataItem, "eff_date")%>'></asp:Label>
+                                                    </ItemTemplate>
+                                                    <HeaderStyle CssClass="text-center font-weight-bold bg-light"></HeaderStyle>
+                                                    <ItemStyle HorizontalAlign="Center"></ItemStyle>
+                                                </asp:TemplateField>  
+                                                  <asp:TemplateField HeaderText="Existing Ins">
+                                                     <ItemTemplate>
+                                                     <asp:Label ID="lblprovider" runat="server" Text='<%#DataBinder.Eval(Container.DataItem, "provider")%>'></asp:Label>
+                                                     </ItemTemplate>
+                                                     <HeaderStyle CssClass="text-center font-weight-bold bg-light"></HeaderStyle>
+                                                     <ItemStyle HorizontalAlign="Center"></ItemStyle>
+                                                 </asp:TemplateField>  
+                                                <asp:TemplateField HeaderText="Status">
+                                                    <ItemTemplate>
+                                                    <asp:Label ID="lblstatus" runat="server" Text='<%#DataBinder.Eval(Container.DataItem, "status")%>'></asp:Label>
+                                                    </ItemTemplate>
+                                                    <HeaderStyle CssClass="text-center font-weight-bold bg-light"></HeaderStyle>
+                                                    <ItemStyle HorizontalAlign="Center"></ItemStyle>
+                                                </asp:TemplateField>  
+                                                 
+                                                 <asp:TemplateField HeaderText="Remarks" HeaderStyle-Width="15%">
                                                      <ItemTemplate>
                                                          <asp:Label ID="lblremark" runat="server" Text='<%#DataBinder.Eval(Container.DataItem, "remark")%>'></asp:Label>
                                                      </ItemTemplate>
